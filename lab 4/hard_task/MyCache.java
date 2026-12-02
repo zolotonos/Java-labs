@@ -182,7 +182,7 @@ public class MyCache<K, V> {
         }
     }
 
-    private boolean isExpired(CacheEntry<K, V> entry, long now) {
+    private boolean isExpired(CacheEntry<?, ?> entry, long now) {
         return ttlMillis > 0 && now >= entry.expireAt;
     }
 
